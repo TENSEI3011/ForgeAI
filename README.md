@@ -20,6 +20,10 @@ python -m forgeai build --brief "I need an assistant that answers HR policy ques
 python chat.py runs/my_agent/agent_definition_final.json
 ```
 
+![The live app's Runs tab showing the report of the committed HR policy run](docs/images/runs-tab.png)
+
+*The live app's Runs tab, open on the committed HR policy run: 19 of 20 eval cases pass, and 4 of 5 held-out cases that were never used for fixing.*
+
 ---
 
 ## Contents
