@@ -1,5 +1,7 @@
 # ForgeAI: the agent that builds agents
 
+[![ci](https://github.com/TENSEI3011/ForgeAI/actions/workflows/ci.yml/badge.svg)](https://github.com/TENSEI3011/ForgeAI/actions/workflows/ci.yml)
+
 **Live app: [forgeai-ocean.streamlit.app](https://forgeai-ocean.streamlit.app/)**. Browse the committed runs and
 chat with the generated agents; building a new agent needs an access code
 ([how it is hosted](#running-the-factory)).
